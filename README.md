@@ -5,7 +5,7 @@
 <h2 align="center">👨‍💻 About Me</h2>
 
 <p align="center">
-  🎓 I'm a 3rd-year B.Tech student <br>
+  🎓 I'm a 4th-year B.Tech student <br>
   💻 Passionate about coding and development <br>
   📚 Currently learning Full-Stack Development <br>
   🌱 Exploring Data Structures, Algorithms, and Web Development <br>
